@@ -2,7 +2,7 @@
 # This file describes the application's metadata and properties.
 
 # The user-visible name of the application.
-name: robot_tracked
+name: robot_tracked_hiwonder
 
 # The icon for the application, can be an emoji or a short string.
 icon: 😀
