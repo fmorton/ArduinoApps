@@ -1,0 +1,6 @@
+name: robot_tracked_l298
+description: A custom Arduino App Lab Brick for the Arduino UNO Q that reads input events from a connected Xbox controller and exposes the controller state over
+ports: []
+bricks:
+- xbox_controller_brick: {}
+icon: 😀
