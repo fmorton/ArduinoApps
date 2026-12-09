@@ -1,10 +1,10 @@
 services:
   xbox_controller_brick:
     build: 
-      context: .        # Looks inside your bricks/xbox_controller_brick folder
+      context: .
       dockerfile: Dockerfile
     container_name: xbox_controller_brick
-    privileged: true     # Mandatory for Linux gamepad USB driver hardware hooks
+    privileged: true
     devices:
       - "/dev/input:/dev/input"
     environment:
