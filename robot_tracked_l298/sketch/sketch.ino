@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // Left Motor (Channel A)
 const int SPEED_LEFT = 9;             // left speed pin (~D9)
 const int DIRECTION_1_LEFT = 4;
@@ -136,3 +137,11 @@ void moveMotor(int in1, int in2, int en, int speed) {
   //digitalWrite(DIRECTION_2_RIGHT, LOW);
   //analogWrite(SPEED_RIGHT, 0);
 //}
+=======
+void setup() {
+}
+
+void loop() {
+  delay(1000);
+}
+>>>>>>> refs/remotes/origin/main

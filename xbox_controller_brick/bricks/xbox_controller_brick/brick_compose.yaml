@@ -2,7 +2,7 @@ services:
   xbox_controller_brick:
     build:
       context: .
-    container_name: xbox_controller_brick
+    #container_name: xbox_controller_brick
     develop:
       watch:
         - action: rebuild
