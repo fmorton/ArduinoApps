@@ -2,11 +2,7 @@ services:
   xbox_controller_brick:
     build:
       context: .
-<<<<<<< HEAD
-    # container_name: xbox_controller_brick
-=======
     #container_name: xbox_controller_brick
->>>>>>> refs/remotes/origin/main
     develop:
       watch:
         - action: rebuild
